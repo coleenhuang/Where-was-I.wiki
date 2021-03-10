@@ -1,16 +1,33 @@
 # Reading Plan
+
+## List all the books in a user's reading plan
 ```
-GET /plan/:user_id
+GET /plan/{user_id}
 ```    
-returns all the books in the reading goals
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+user_id | string | path | **required** 
 
-/plan/:user_id
-body {
-    book_id
-}
-add new book to reading plan for user
+## Add book to reading plan
+```
+POST /plan/{user_id}
+```
+
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+user_id | string | path | **required** 
+book_id | string | body |
+
+## Remove books from reading plan
+Resets the reading plan by default.
 
 ```
-DELETE /plan/:user_id  
+DELETE /plan/:user_id
 ```
-resets the reading plan. removes all books from the plan
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+user_id | string | path | **required** 
+book_id | string | body | removes specific book from reading plan
