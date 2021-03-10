@@ -1,5 +1,6 @@
 # GET Endpoints
-/users  
+
+```/users  ```
 return the whole list of users
 
 /users/:user_id  
