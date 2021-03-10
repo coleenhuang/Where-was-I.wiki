@@ -47,7 +47,7 @@ book_id | string | path | **required** book_id parameter
 ```
  GET /books/{book_id}/verses
 ```  
-returns all the verses for that book
+
 
 ### Parameters
 Name | Type | In | Description
