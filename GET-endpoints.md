@@ -1,22 +1,22 @@
 # GET Endpoints
 
-```/users  ```
-return the whole list of users
+```/users  ```  
+returns the whole list of users
 
-/users/:user_id  
+```/users/:user_id```   
 returns the user with that id
 
 
-/books  
+```/books```  
 returns a list of all the books
 
-/books/:book_id 
+```/books/:book_id ```  
 returns the book with that id
 
-/books/:book_id/chapters
+``` /books/:book_id/chapters ```
 returns all the chapters for that book
 
-/books/:book_id/verses  
+```/books/:book_id/verses```  
 returns all the verses for that book
 
 
