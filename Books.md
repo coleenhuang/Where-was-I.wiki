@@ -1,0 +1,55 @@
+# Books
+
+##  List all books
+``` 
+GET /books
+```  
+### Default response
+```
+Status: 200 OK
+```
+```
+[
+    {
+        "id": 1,
+        "book_name": "Matthew",
+        "num_of_chapts": 28
+    },
+    {
+        "id": 2,
+        "book_name": "Mark",
+        "num_of_chapts": 16
+    }
+]
+```
+
+
+## Get a specific book
+```
+GET /books/{book_id}
+```  
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+book_id | string | path | **required** book_id parameter
+
+## List all chapters within a book
+``` 
+GET /books/{book_id}/chapters 
+```  
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+book_id | string | path | **required** book_id parameter
+
+
+## List all verses within a book
+```
+ GET /books/{book_id}/verses
+```  
+returns all the verses for that book
+
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+book_id | string | path | **required** book_id parameter

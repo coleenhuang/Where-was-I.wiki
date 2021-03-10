@@ -5,6 +5,7 @@ fetches a user from the database
 ```
 GET /users/{user_id}
 ```
+### Parameters
 Name | Type | In | Description
 -----|------|----|------------
 userid | string | path | **required** unique identifier for user from auth0
@@ -26,6 +27,7 @@ Removes the user from the database
 ```
 GET /users/{user_id}
 ```
+### Parameters
 Name | Type | In | Description
 -----|------|----|------------
 userid | string | path | **required** unique identifier for user from auth0
