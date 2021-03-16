@@ -4,6 +4,11 @@
 ``` 
 GET /books
 ```  
+### Parameters
+Name | Type | In | Description
+-----|------|----|------------
+testament | string | query | Use to filter by old or new testament
+
 ### Default response
 ```
 Status: 200 OK
