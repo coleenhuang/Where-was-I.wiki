@@ -13,12 +13,14 @@ Status: 200 OK
     {
         "id": 1,
         "book_name": "Matthew",
-        "num_of_chapts": 28
+        "num_of_chapts": 28,
+        "testament": "New"
     },
     {
         "id": 2,
         "book_name": "Mark",
-        "num_of_chapts": 16
+        "num_of_chapts": 16,
+        "testament": "New"
     }
 ]
 ```
