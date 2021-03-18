@@ -8,9 +8,9 @@ GET /read/{user_id}
 Name | Type | In | Description
 -----|------|----|------------
 user_id | string | path | **required** 
-book_id | string | query | filters verses by book<br/>cannot be used at the same time as chapter_id parameter
-chapter_id | string | query | filters verses by chapter <br /> cannot be used at the same time as book_id parameter
-limit| integer | query | enter a number between 1 and 100 <br /> default is 20
+id_type | string | query | needs to be used with filter_id <br /> identifies if filter_id is a chapter_id or book_id <br/> valid inputs are book and chapter
+filter_id | integer | query | use to filter by either book_id or chapter_id
+limit| integer | query | enter a number between 1 and 100 <br /> default is 50
 offset| integer | query | default is 0
 
 
