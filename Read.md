@@ -10,6 +10,8 @@ Name | Type | In | Description
 user_id | string | path | **required** 
 book_id | string | query | filters verses by book<br/>cannot be used at the same time as chapter_id parameter
 chapter_id | string | query | filters verses by chapter <br /> cannot be used at the same time as book_id parameter
+limit| integer | query | enter a number between 1 and 100 <br /> default is 20
+offset| integer | query | default is 0
 
 
 ## Change a whole chapter to read status

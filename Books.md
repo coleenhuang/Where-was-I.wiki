@@ -7,7 +7,7 @@ GET /books
 ### Parameters
 Name | Type | In | Description
 -----|------|----|------------
-testament | string | query | Use to filter by old or new testament
+testament | string | query | Use to filter by old or new testament <br /> Valid inputs are "Old" or "New" 
 
 ### Default response
 ```
