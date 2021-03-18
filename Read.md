@@ -47,6 +47,5 @@ DELETE /read/{user_id}
 Name | Type | In | Description
 -----|------|----|------------
 user_id | string | path | **required** 
-book_id | string | query | removes all verses in that book from read status<br/>cannot be used at the same time as chapter_id or verse_id parameter
-chapter_id | string | query | removes all verses in that chapter from read status<br/>cannot be used at the same time as book_id or verse_id parameter
-verse_id | string | query |  <br /> removes specific verse from read status<br/>cannot be used at the same time as chapter_id or book_id parameter
+id_type | string | body | **required** identifies if filter_id is a chapter_id or book_id <br/> valid inputs are book, chapter or verse
+delete_id | integer | body | **required** use to specify book, chapter or verse to delete
