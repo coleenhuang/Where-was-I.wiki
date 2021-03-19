@@ -22,6 +22,8 @@ Name | Type | In | Description
 -----|------|----|------------
 verse_id | integer | path |**required**
 
+------------------
+
 ### By chapter id and verse name
 ```
 GET /api/verses/{chapter_id}/{verse_name}
