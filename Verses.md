@@ -11,6 +11,9 @@ limit| integer | query | enter a number between 1 and 100 <br /> default is 50
 offset| integer | query | default is 0
 
 ## Get a specific verse
+
+### Get a verse by verse id
+
 ```
 GET /api/verses/{verse_id}
 ```
