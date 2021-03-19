@@ -17,4 +17,4 @@ GET /api/verses/{verse_id}
 ### Parameters
 Name | Type | In | Description
 -----|------|----|------------
-verse_id | integer |**required**
+verse_id | integer | path |**required**
