@@ -11,3 +11,5 @@ Welcome to the documentation for Where-was-I!
 
 [Reading plan Endpoints](https://github.com/coleenhuang/Where-was-I/wiki/Reading-Plan)
 
+[Reading progress Endpoints](https://github.com/coleenhuang/Where-was-I/wiki/Reading-Progress)
+
