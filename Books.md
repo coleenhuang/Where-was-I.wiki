@@ -50,15 +50,3 @@ Name | Type | In | Description
 book_id | string | path | **required** book_id parameter
 
 
-## List all verses within a book
-```
- GET /books/{book_id}/verses
-```  
-
-
-### Parameters
-Name | Type | In | Description
------|------|----|------------
-book_id | string | path | **required** book_id parameter
-limit| integer | query | enter a number between 1 and 100 <br /> default is 50
-offset| integer | query | default is 0
