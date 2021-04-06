@@ -1,7 +1,7 @@
 # List the reading progress by user
 
 ```
-GET /api/read/{userid}
+GET /api/progress/{userid}
 ```
 ### Parameters
 Name | Type | In | Description
@@ -10,7 +10,7 @@ user_id | string | path | **required**
 
 ## Add reading progress of user
 ```
-POST /api/read/{user_id}
+POST /api/progress/{user_id}
 ```
 
 ### Parameters
@@ -36,7 +36,7 @@ end_verse | integer| body | **required**
 ## Reset reading progress
 
 ```
-DELETE /plan/:user_id
+DELETE /progress/:user_id
 ```
 ### Parameters
 Name | Type | In | Description
